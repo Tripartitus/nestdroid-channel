@@ -15,7 +15,7 @@ only.
 
 ## Links
 
-- App information, screenshots and the newest APK: [Tripartitus/nestdroid-releases](https://github.com/Tripartitus/nestdroid-releases)
+- App information, screenshots and the newest APK: [cabelotus/nestdroid-releases](https://github.com/cabelotus/nestdroid-releases)
 - Buy Me a Coffee: [buymeacoffee.com/cabelotus](https://buymeacoffee.com/cabelotus)
 
 NestDroid is developed by **Cabelotus**.
